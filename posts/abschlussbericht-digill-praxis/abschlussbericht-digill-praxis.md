@@ -1,5 +1,6 @@
 ---
 title: "RPTU: DIGILL@Praxis"
+image: ../../logos/RPTU_Logo.jpeg
 format: html
 categories: ['Digitalisierung', 'Unterricht', 'Didaktik', 'Berufsschule', 'Unterrichtspraxis', 'Metalltechnik', 'Elektrotechnik', 'Informatik']
 ---
