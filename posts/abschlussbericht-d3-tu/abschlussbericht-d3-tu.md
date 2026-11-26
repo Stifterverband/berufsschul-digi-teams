@@ -1,5 +1,6 @@
 ---
 title: "TU Berlin: D³@TU macht Schule"
+image: ../../logos/TU_Berlin_Logo.jpg
 format: html
 categories: ['Digitalisierung', 'Unterricht', 'Didaktik', 'Ingenieurwissenschaften', 'Praxisorientierung']
 ---
