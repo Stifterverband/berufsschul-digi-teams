@@ -1,5 +1,6 @@
 ---
 title: "Universität Paderborn: LehrKraft voraus!"
+image: ../../logos/Paderborn_Logo.jpg
 format: html
 categories: ['Digitalisierung', 'Unterricht', 'Didaktik', 'Berufsschule', 'Künstliche Intelligenz']
 ---
