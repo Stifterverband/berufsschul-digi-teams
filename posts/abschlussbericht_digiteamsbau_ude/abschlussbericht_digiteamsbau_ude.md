@@ -1,5 +1,7 @@
 ---
 title: "UDE: DigiTeamsBau"
+image: berufsschul-digi-teams
+/logos/UDE_Logo.jpg
 subtitle: "Digitale Kompetenzen als Querschnittsthema im Lehramtsstudium Bautechnik und Tiefbautechnik"
 format: html
 categories: ['Bautechnik', 'Curriculumentwicklung', 'OER', 'Künstliche Intelligenz', 'Weiterbildung']
